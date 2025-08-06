@@ -1,0 +1,43 @@
+.demo{
+    height: 150px;
+    width: 150px;
+    background-color: aqua;
+    position: relative;
+    left: 0px;
+    animation-name: myanimation;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+}
+.demo1{
+    height: 150px;
+    width: 150px;
+    background-color: black;
+    position: relative;
+    animation-name: myanimation;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in;
+}
+.demo2{
+    height: 150px;
+    width: 150px;
+    background-color: aquamarine;
+    position: relative;
+    animation-name: myanimation;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-out;
+}
+
+@keyframes myanimation{
+     0%{
+        left: 0px;
+     }
+     50%{
+        left: 100px;
+     }
+     100%{
+        left: 400px;
+     }
+}

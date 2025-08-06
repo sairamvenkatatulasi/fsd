@@ -1,0 +1,18 @@
+/* space combinator */
+/* .Parent h1{
+    color: red;
+} */
+
+/* greaterthan combinator */
+/* .Parent > h1{
+    color: red;
+} */
+ /* plus */
+ div + p{
+    color: red;
+}
+
+/* tild */
+/* div ~ p{
+    color: red;
+} */

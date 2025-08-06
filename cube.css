@@ -1,0 +1,48 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100svh;
+    background-color: white;
+    perspective: 1000px;
+}
+.cube{
+    height: 200px;
+    width: 200px;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: myanimation 5s infinite linear;
+}
+@keyframes myanimation {
+    100%{
+        transform: rotateX(360deg) rotateY(360deg);
+    }
+}
+.cube div{
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    background-image: radial-gradient(black,rgba(0, 255, 255, 0.648),black);
+    border: 2px solid white;
+    box-shadow: 0px 0px 5px 5px silver;
+    
+}
+
+.left{
+    transform: rotateY(90deg) translateZ(100px);
+}
+.right{
+    transform: rotateY(90deg) translateZ(-100px);
+}
+.top{
+    transform: rotateX(90deg) translateZ(100px);
+}
+.bottom{
+    transform: rotateX(90deg) translateZ(-100px);
+}
+.front{
+    transform: translateZ(100px);
+}
+.back{
+    transform: translateZ(-100px);
+}

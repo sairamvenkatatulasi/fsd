@@ -1,0 +1,34 @@
+.first{
+    width: 350px;
+    height: 350px;
+     background-image: linear-gradient(to top,red,pink,black);
+    background-image: linear-gradient(to left,yellow,black,red);
+    background-image: linear-gradient(to right,yellow,black,red);
+    background-image: linear-gradient(to bottom,yellow,black,red);
+    background-image: linear-gradient(to  top left,yellow,black,red);
+    background-image: linear-gradient(to top right,yellow,black,red);
+    background-image: linear-gradient(to bottom left,yellow,black,red);
+    background-image: linear-gradient(to bottom right,yellow,black,red); 
+    /* background-image: radial-gradient(red,black 50%,pink 60%);
+    background-image: repeating-radial-gradient(red 5%,blue 15%,green 35%); */
+    /* background-image: conic-gradient(red,green,pink,blue);
+    background-image: conic-gradient(at 50% 50%,red,green,pink,blue);
+    border-radius: 50%; */
+}
+.second{
+    width: 350px;
+    height: 350px;
+    background-image: radial-gradient(red,black 50%);
+}
+.third{
+     width: 350px;
+    height: 350px;
+     background-image: repeating-radial-gradient(red 5%,blue 15%,green 35%); 
+}
+.four{
+      width: 350px;
+    height: 350px;
+     background-image: conic-gradient(red,green,pink,blue);
+    background-image: conic-gradient(at 50% 50%,red,green,pink,blue);
+    border-radius: 50%;
+}

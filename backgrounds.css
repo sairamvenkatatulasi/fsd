@@ -1,0 +1,22 @@
+.My_div{
+    width: 750px;
+    height: 550px;
+    border: 2px solid red;
+    /* background-color: pink; */
+    background-image: url("./myimage.jpg");
+    background-repeat: repeat;
+    /* background-repeat: repeat;
+    background-repeat: repeat-x;
+    background-repeat: repeat-y;
+    background-size: 100% 100%; */
+
+    background-position: top left;
+    background-position: top center;
+    background-position: top right;
+    background-position: center left;
+    background-position: center center;
+    background-position: center right;
+    background-position: bottom left;
+    background-position: bottom center;
+    background-position: bottom right;
+}

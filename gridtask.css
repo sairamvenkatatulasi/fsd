@@ -1,0 +1,76 @@
+.parent{
+    width: 500px;
+    height: 500px;
+    border: 5px solid black;
+    color: rgb(255,255,255);
+    font-size: 40px;
+    display: grid;
+    grid-template-rows: 1fr 2fr 3fr ;
+    grid-template-columns: 1fr 2fr 1fr ;
+    /* grid-template-rows: 2fr 1fr 2fr;
+    grid-template-columns: repeat(100,1fr); */
+    background-color: white;
+}
+.child1{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    justify-self: end;
+    align-self: end;
+}
+.child2{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    justify-self: center;
+    align-self: end;
+}
+.child3{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    justify-self: start;
+    align-self: end;
+}
+.child4{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    justify-self: end;
+    align-self: center;
+}
+.child5{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    justify-self: center;
+    align-self: center;
+}
+.child6{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    justify-self: start;
+    align-self: center;
+}
+.child7{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    justify-self: end;
+    align-self: start;
+}
+.child8{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    justify-self: center;
+    align-self: start;
+}
+.child9{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    justify-self: start;
+    align-self: start;
+}

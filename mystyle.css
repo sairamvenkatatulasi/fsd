@@ -1,0 +1,37 @@
+/* .heading{ */
+    /* border-top: 2px;
+    border-top-style:  solid;
+    border-top-color:  green;
+
+     border-right: 2px;
+    border-right-style:  dashed;
+    border-right-color:  black;
+
+     border-bottom: 2px;
+    border-bottom-style:  groove;
+    border-bottom-color:  pink;
+
+     border-left: 2px;
+    border-left-style:  dotted;
+    border-left-color:  yellow; */
+
+    /* border: 5px solid green;
+    border-radius: 50px; */
+/* } */
+
+.parent{
+    width: 500px;
+    height: 500px;
+    border-top:5px solid red;
+    border-right:6px dashed pink;
+    border-bottom:7px groove yellow;
+    border-left:4px dotted black;
+    border-bottom-left-radius: 250px;
+    border-bottom-right-radius: 250px;
+}
+.child{
+    width:calc(500px/2);
+    height:calc(500px/2);
+    border: 3px solid green;
+    border-radius: 50%;
+}
